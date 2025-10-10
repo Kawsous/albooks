@@ -19,5 +19,5 @@ server.use(router) //rotas na porta 3000
 
 server.listen(8000, () => {
   console.log("Bem vindo");
-  console.log("API disponível no endereco: http://localhost:8000")
+  console.log("API disponível em http://localhost:8000")
 })
